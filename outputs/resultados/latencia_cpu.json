@@ -1,0 +1,20 @@
+{
+  "equipo": "CPU de la laptop (Ryzen 9 8940HX), batch 1, mediana",
+  "hilos_pytorch": 16,
+  "pytorch_ms": {
+    "mobilenet_v3_large": 10.63,
+    "cnn_base": 4.43,
+    "efficientnet_b0": 13.24,
+    "deit_tiny": 9.83
+  },
+  "onnx_ms": {
+    "mobilenet_v3_large": {
+      "1_hilos": 4.49,
+      "4_hilos": 1.65
+    },
+    "efficientnet_b0": {
+      "1_hilos": 9.22,
+      "4_hilos": 3.38
+    }
+  }
+}

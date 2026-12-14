@@ -1,0 +1,86 @@
+15:37:39  deit_tiny: 87,765 train | 15,000 val | batch 128 | máx. 12 épocas
+15:38:03    época 1 paso 100/685 pérdida 2.2531
+15:38:11    época 1 paso 200/685 pérdida 2.0007
+15:38:18    época 1 paso 300/685 pérdida 1.8489
+15:38:26    época 1 paso 400/685 pérdida 1.7576
+15:38:33    época 1 paso 500/685 pérdida 1.6936
+15:38:41    época 1 paso 600/685 pérdida 1.6515
+15:39:08  época 1 (fase 1) pérdida 1.6248 | val 1.6579 F1 0.4128 acc 0.6137 | 89s | VRAM 0.55 GB
+15:39:14    época 2 paso 100/685 pérdida 1.4029
+15:39:21    época 2 paso 200/685 pérdida 1.4132
+15:39:26    época 2 paso 300/685 pérdida 1.4112
+15:39:32    época 2 paso 400/685 pérdida 1.4094
+15:39:39    época 2 paso 500/685 pérdida 1.4059
+15:39:46    época 2 paso 600/685 pérdida 1.4037
+15:40:08  época 2 (fase 1) pérdida 1.4046 | val 1.6118 F1 0.4219 acc 0.6391 | 60s | VRAM 0.43 GB
+15:40:14    época 3 paso 100/685 pérdida 1.3751
+15:40:21    época 3 paso 200/685 pérdida 1.3803
+15:40:27    época 3 paso 300/685 pérdida 1.3808
+15:40:33    época 3 paso 400/685 pérdida 1.3831
+15:40:39    época 3 paso 500/685 pérdida 1.3857
+15:40:46    época 3 paso 600/685 pérdida 1.3873
+15:41:08  época 3 (fase 1) pérdida 1.3881 | val 1.6383 F1 0.4170 acc 0.6213 | 60s | VRAM 0.43 GB
+15:41:19    época 4 paso 100/685 pérdida 1.3478
+15:41:30    época 4 paso 200/685 pérdida 1.2855
+15:41:41    época 4 paso 300/685 pérdida 1.2401
+15:41:52    época 4 paso 400/685 pérdida 1.2019
+15:42:04    época 4 paso 500/685 pérdida 1.1754
+15:42:16    época 4 paso 600/685 pérdida 1.1531
+15:42:42  época 4 (fase 2) pérdida 1.1365 | val 1.1980 F1 0.7410 acc 0.8347 | 94s | VRAM 2.62 GB
+15:42:53    época 5 paso 100/685 pérdida 0.9898
+15:43:04    época 5 paso 200/685 pérdida 0.9775
+15:43:15    época 5 paso 300/685 pérdida 0.9669
+15:43:29    época 5 paso 400/685 pérdida 0.9611
+15:43:40    época 5 paso 500/685 pérdida 0.9553
+15:43:52    época 5 paso 600/685 pérdida 0.9501
+15:44:19  época 5 (fase 2) pérdida 0.9448 | val 1.0329 F1 0.8356 acc 0.9156 | 97s | VRAM 2.49 GB
+15:44:30    época 6 paso 100/685 pérdida 0.8862
+15:44:41    época 6 paso 200/685 pérdida 0.8872
+15:44:52    época 6 paso 300/685 pérdida 0.8861
+15:45:03    época 6 paso 400/685 pérdida 0.8851
+15:45:16    época 6 paso 500/685 pérdida 0.8839
+15:45:28    época 6 paso 600/685 pérdida 0.8814
+15:45:55  época 6 (fase 2) pérdida 0.8798 | val 1.0556 F1 0.8185 acc 0.9050 | 96s | VRAM 2.49 GB
+15:46:06    época 7 paso 100/685 pérdida 0.8389
+15:46:17    época 7 paso 200/685 pérdida 0.8420
+15:46:28    época 7 paso 300/685 pérdida 0.8372
+15:46:40    época 7 paso 400/685 pérdida 0.8375
+15:46:52    época 7 paso 500/685 pérdida 0.8400
+15:47:03    época 7 paso 600/685 pérdida 0.8411
+15:47:30  época 7 (fase 2) pérdida 0.8401 | val 0.9630 F1 0.8795 acc 0.9475 | 94s | VRAM 2.49 GB
+15:47:41    época 8 paso 100/685 pérdida 0.8166
+15:47:51    época 8 paso 200/685 pérdida 0.8127
+15:48:03    época 8 paso 300/685 pérdida 0.8124
+15:48:15    época 8 paso 400/685 pérdida 0.8112
+15:48:26    época 8 paso 500/685 pérdida 0.8112
+15:48:37    época 8 paso 600/685 pérdida 0.8107
+15:49:03  época 8 (fase 2) pérdida 0.8091 | val 0.9784 F1 0.8769 acc 0.9415 | 94s | VRAM 2.49 GB
+15:49:14    época 9 paso 100/685 pérdida 0.7759
+15:49:25    época 9 paso 200/685 pérdida 0.7782
+15:49:36    época 9 paso 300/685 pérdida 0.7780
+15:49:47    época 9 paso 400/685 pérdida 0.7802
+15:50:02    época 9 paso 500/685 pérdida 0.7825
+15:50:16    época 9 paso 600/685 pérdida 0.7809
+15:50:42  época 9 (fase 2) pérdida 0.7813 | val 0.9567 F1 0.8784 acc 0.9481 | 99s | VRAM 2.49 GB
+15:50:53    época 10 paso 100/685 pérdida 0.7618
+15:51:04    época 10 paso 200/685 pérdida 0.7629
+15:51:17    época 10 paso 300/685 pérdida 0.7610
+15:51:29    época 10 paso 400/685 pérdida 0.7613
+15:51:42    época 10 paso 500/685 pérdida 0.7611
+15:51:55    época 10 paso 600/685 pérdida 0.7620
+15:52:21  época 10 (fase 2) pérdida 0.7612 | val 0.9653 F1 0.8814 acc 0.9447 | 99s | VRAM 2.49 GB
+15:52:32    época 11 paso 100/685 pérdida 0.7509
+15:52:43    época 11 paso 200/685 pérdida 0.7483
+15:52:55    época 11 paso 300/685 pérdida 0.7488
+15:53:07    época 11 paso 400/685 pérdida 0.7468
+15:53:19    época 11 paso 500/685 pérdida 0.7473
+15:53:32    época 11 paso 600/685 pérdida 0.7467
+15:53:57  época 11 (fase 2) pérdida 0.7472 | val 0.9610 F1 0.8843 acc 0.9465 | 96s | VRAM 2.49 GB
+15:54:08    época 12 paso 100/685 pérdida 0.7426
+15:54:19    época 12 paso 200/685 pérdida 0.7440
+15:54:30    época 12 paso 300/685 pérdida 0.7428
+15:54:44    época 12 paso 400/685 pérdida 0.7418
+15:54:57    época 12 paso 500/685 pérdida 0.7409
+15:55:09    época 12 paso 600/685 pérdida 0.7401
+15:55:35  época 12 (fase 2) pérdida 0.7397 | val 0.9601 F1 0.8903 acc 0.9470 | 98s | VRAM 2.49 GB
+15:55:35  Fin: mejor F1 val 0.8903 en 17.9 min -> C:\Users\User\Downloads\proyecto-vehiculos\outputs\modelos\deit_tiny\best.pt

@@ -1,0 +1,47 @@
+{
+  "formula": "1/sqrt(frecuencia), normalizado a media 1 (sum = n_clases)",
+  "orden_clases": [
+    "car",
+    "pickup_truck",
+    "work_van",
+    "bus",
+    "single_unit_truck",
+    "articulated_truck",
+    "motorcycle",
+    "bicycle",
+    "background"
+  ],
+  "conteos_train": {
+    "car": 20000,
+    "pickup_truck": 20000,
+    "work_van": 6760,
+    "bus": 7216,
+    "single_unit_truck": 3583,
+    "articulated_truck": 7225,
+    "motorcycle": 1382,
+    "bicycle": 1599,
+    "background": 20000
+  },
+  "pesos": {
+    "car": 0.506983,
+    "pickup_truck": 0.506983,
+    "work_van": 0.872037,
+    "bus": 0.844034,
+    "single_unit_truck": 1.197802,
+    "articulated_truck": 0.843508,
+    "motorcycle": 1.928654,
+    "bicycle": 1.793016,
+    "background": 0.506983
+  },
+  "pesos_lista": [
+    0.506983,
+    0.506983,
+    0.872037,
+    0.844034,
+    1.197802,
+    0.843508,
+    1.928654,
+    1.793016,
+    0.506983
+  ]
+}

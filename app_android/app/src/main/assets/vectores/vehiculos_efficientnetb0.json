@@ -1,0 +1,221 @@
+{
+  "modelo": "vehiculos_efficientnetb0.onnx",
+  "entrada": "float32 little-endian, forma [1,3,224,224], RGB 0-1",
+  "clases": [
+    "car",
+    "pickup_truck",
+    "work_van",
+    "bus",
+    "single_unit_truck",
+    "articulated_truck",
+    "motorcycle",
+    "bicycle",
+    "background"
+  ],
+  "categorias": [
+    "menor",
+    "liviano",
+    "pesado",
+    "fondo"
+  ],
+  "casos": [
+    {
+      "imagen": "imagenes/0_car.jpg",
+      "entrada": "entradas/0_car.bin",
+      "clase_real": "car",
+      "probs_clase": [
+        0.808214,
+        0.006661,
+        0.087336,
+        0.01084,
+        0.011923,
+        0.008738,
+        0.033013,
+        0.025194,
+        0.008081
+      ],
+      "probs_categoria": [
+        0.058207,
+        0.902211,
+        0.031501,
+        0.008081
+      ]
+    },
+    {
+      "imagen": "imagenes/1_pickup_truck.jpg",
+      "entrada": "entradas/1_pickup_truck.bin",
+      "clase_real": "pickup_truck",
+      "probs_clase": [
+        0.01222,
+        0.82623,
+        0.019985,
+        0.018603,
+        0.020915,
+        0.01547,
+        0.045679,
+        0.032029,
+        0.00887
+      ],
+      "probs_categoria": [
+        0.077708,
+        0.858435,
+        0.054987,
+        0.00887
+      ]
+    },
+    {
+      "imagen": "imagenes/2_work_van.jpg",
+      "entrada": "entradas/2_work_van.bin",
+      "clase_real": "work_van",
+      "probs_clase": [
+        0.006713,
+        0.015926,
+        0.873292,
+        0.026851,
+        0.018402,
+        0.007632,
+        0.021002,
+        0.023292,
+        0.006891
+      ],
+      "probs_categoria": [
+        0.044293,
+        0.895931,
+        0.052885,
+        0.006891
+      ]
+    },
+    {
+      "imagen": "imagenes/3_bus.jpg",
+      "entrada": "entradas/3_bus.bin",
+      "clase_real": "bus",
+      "probs_clase": [
+        0.00351,
+        0.019174,
+        0.008034,
+        0.890526,
+        0.013459,
+        0.015753,
+        0.020902,
+        0.024738,
+        0.003904
+      ],
+      "probs_categoria": [
+        0.04564,
+        0.030718,
+        0.919738,
+        0.003904
+      ]
+    },
+    {
+      "imagen": "imagenes/4_single_unit_truck.jpg",
+      "entrada": "entradas/4_single_unit_truck.bin",
+      "clase_real": "single_unit_truck",
+      "probs_clase": [
+        0.002824,
+        0.002542,
+        0.001174,
+        0.002893,
+        0.959421,
+        0.015276,
+        0.007357,
+        0.006432,
+        0.00208
+      ],
+      "probs_categoria": [
+        0.013789,
+        0.00654,
+        0.977591,
+        0.00208
+      ]
+    },
+    {
+      "imagen": "imagenes/5_articulated_truck.jpg",
+      "entrada": "entradas/5_articulated_truck.bin",
+      "clase_real": "articulated_truck",
+      "probs_clase": [
+        0.007374,
+        0.005054,
+        0.01556,
+        0.009569,
+        0.007949,
+        0.896536,
+        0.027371,
+        0.02342,
+        0.007168
+      ],
+      "probs_categoria": [
+        0.050791,
+        0.027988,
+        0.914054,
+        0.007168
+      ]
+    },
+    {
+      "imagen": "imagenes/6_motorcycle.jpg",
+      "entrada": "entradas/6_motorcycle.bin",
+      "clase_real": "motorcycle",
+      "probs_clase": [
+        0.001169,
+        0.001179,
+        0.003005,
+        0.002258,
+        0.003083,
+        0.002735,
+        0.978171,
+        0.007668,
+        0.000732
+      ],
+      "probs_categoria": [
+        0.98584,
+        0.005353,
+        0.008076,
+        0.000732
+      ]
+    },
+    {
+      "imagen": "imagenes/7_bicycle.jpg",
+      "entrada": "entradas/7_bicycle.bin",
+      "clase_real": "bicycle",
+      "probs_clase": [
+        0.016405,
+        0.012945,
+        0.008314,
+        0.006109,
+        0.007325,
+        0.004889,
+        0.01275,
+        0.918917,
+        0.012346
+      ],
+      "probs_categoria": [
+        0.931667,
+        0.037664,
+        0.018323,
+        0.012346
+      ]
+    },
+    {
+      "imagen": "imagenes/8_background.jpg",
+      "entrada": "entradas/8_background.bin",
+      "clase_real": "background",
+      "probs_clase": [
+        0.011225,
+        0.008202,
+        0.011815,
+        0.01622,
+        0.02239,
+        0.018986,
+        0.038117,
+        0.031548,
+        0.841498
+      ],
+      "probs_categoria": [
+        0.069665,
+        0.031242,
+        0.057596,
+        0.841498
+      ]
+    }
+  ]
+}

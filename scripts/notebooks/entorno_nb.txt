@@ -1,0 +1,21 @@
+# ── Configuración de entorno: runtime local / Colab alojado ──────────────────
+import sys, subprocess
+from pathlib import Path
+
+try:
+    import google.colab          # solo existe en Colab ALOJADO (VM de Google)
+    EN_COLAB = True
+except ImportError:
+    EN_COLAB = False             # runtime local (también con Colab conectado a la laptop) o Jupyter
+
+if EN_COLAB:
+    from google.colab import drive
+    drive.mount('/content/drive')
+    PROJECT_DIR = Path('/content/drive/MyDrive/clasificador_de_vehiculos')
+    subprocess.run([sys.executable, '-m', 'pip', 'install', '-q', 'timm', 'onnx', 'onnxruntime',
+                    'imagehash', 'scikit-learn', 'tabulate', 'pyarrow'], check=True)
+else:
+    PROJECT_DIR = Path.cwd().parent if Path.cwd().name == 'notebooks' else Path.cwd()
+RAIZ = PROJECT_DIR
+sys.path.insert(0, str(PROJECT_DIR / 'src'))
+print('Entorno:', 'Colab alojado' if EN_COLAB else 'local', '| PROJECT_DIR =', PROJECT_DIR)

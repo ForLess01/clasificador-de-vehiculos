@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- car silhouette -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M30,60 L35,46 Q36.5,42 41,42 L67,42 Q71.5,42 73,46 L78,60 L80,60 Q82,60 82,62 L82,68 Q82,70 80,70 L28,70 Q26,70 26,68 L26,62 Q26,60 28,60 Z" />
+    <path android:fillColor="#0B6E6E"
+        android:pathData="M39,48 L69,48 L73,58 L35,58 Z" />
+    <path android:fillColor="#0B6E6E"
+        android:pathData="M36,70 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+    <path android:fillColor="#0B6E6E"
+        android:pathData="M72,70 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+</vector>

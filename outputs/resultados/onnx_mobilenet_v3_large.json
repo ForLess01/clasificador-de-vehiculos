@@ -1,0 +1,40 @@
+{
+  "experimento": "mobilenet_v3_large",
+  "archivo": "vehiculos_mobilenetv3.onnx",
+  "n_test": 73033,
+  "clase": {
+    "accuracy": 0.9496528966357674,
+    "f1_macro": 0.8879930516298439,
+    "f1_por_clase": {
+      "car": 0.9592432432432433,
+      "pickup_truck": 0.8388101983002832,
+      "work_van": 0.7664705882352941,
+      "bus": 0.9562398703403565,
+      "single_unit_truck": 0.7466196355085244,
+      "articulated_truck": 0.8906613492854769,
+      "motorcycle": 0.8945686900958466,
+      "bicycle": 0.9452449567723343,
+      "background": 0.9940789328872356
+    }
+  },
+  "categoria": {
+    "accuracy": 0.9913189927840839,
+    "f1_macro": 0.9709454952040978,
+    "f1_por_clase": {
+      "menor": 0.945619335347432,
+      "liviano": 0.9941908713692946,
+      "pesado": 0.9500321130378934,
+      "fondo": 0.9939396610617713
+    }
+  },
+  "coincide_con_pytorch": 0.9956731888324456,
+  "tamano_mb": 16.85,
+  "verificacion": {
+    "imagenes": 209,
+    "dif_max_probs_clase": 3.0994415283203125e-06,
+    "dif_max_probs_categoria": 2.9802322387695312e-06,
+    "predicciones_distintas": 0,
+    "tolerancia": 0.0001,
+    "correcto": true
+  }
+}

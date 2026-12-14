@@ -1,0 +1,30 @@
+{
+  "batch": 128,
+  "epocas_fase1": 3,
+  "lr_fase1": 0.001,
+  "paciencia": 4,
+  "label_smoothing": 0.1,
+  "weight_decay": 0.05,
+  "val_n": 15000,
+  "seed": 42,
+  "max_epocas": 12,
+  "lr_fase2": 0.001,
+  "experimento": "cnn_base",
+  "modelo": "cnn_base",
+  "fraccion": 1.0,
+  "n_train": 87765,
+  "n_val": 15000,
+  "torch": "2.11.0+cu128",
+  "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "fases": [
+    {
+      "fase": 2,
+      "congelado": false,
+      "epocas_max": 12,
+      "lr": 0.001
+    }
+  ],
+  "mejor_f1_val": 0.5905625987344814,
+  "epocas_entrenadas": 12,
+  "minutos": 17.3
+}

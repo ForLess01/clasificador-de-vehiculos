@@ -1,0 +1,72 @@
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# Dataset (download from the link in data/)
+data/*
+!data/link del Dataset.txt
+
+# Regenerable caches and resume checkpoints
+outputs/cache/
+outputs/modelos/*/ultimo.pt
+entrega_apk.zip
+
+# Drive delivery bundle (rebuilt from the project)
+entrega/
+
+# Android build output and local settings
+app_android/**/build/
+app_android/.gradle/
+app_android/.idea/
+app_android/.kotlin/
+app_android/local.properties
+
+# Large artifacts published in the Drive folder instead (GitHub limit 100 MB)
+*.apk
+*.mp4
+*.tar
+outputs/metadata_train.csv
+outputs/dataset_limpio.csv
+outputs/splits/train_completo_sin_tope.csv
+outputs/app/version_1/
+outputs/app/evaluacion_fotos_reales/imagenes/
+Videos Propios/
+
+# Video project: generated media, dependencies and old versions
+video/audio/
+video/version_*/
+video/proyecto_remotion/node_modules/
+video/proyecto_remotion/out/
+video/proyecto_remotion/public/audio/
+
+# LaTeX build output and old versions
+informe/build/
+informe/version_app_v1/
+presentacion/version_app_v1/
+presentacion/latex/build/
+*.aux
+*.log
+*.fls
+*.fdb_latexmk
+*.xdv
+*.bbl
+*.bcf
+*.blg
+*.run.xml
+*.toc
+*.out
+*.nav
+*.snm
+
+# Drive upload staging (hard links to entrega/)
+entrega_drive/
+
+# Not part of the code repository: production material of the report, slides and video.
+# Only the final PDFs are versioned; everything else is delivered through Google Drive.
+video/
+informe/*
+!informe/Informe_Final.pdf
+presentacion/*
+!presentacion/Presentacion_Final.pdf
+outputs/app/pruebas_celular/

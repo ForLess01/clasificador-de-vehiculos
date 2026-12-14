@@ -1,0 +1,3 @@
+https://tcd.miovision.com/challenge/dataset.html
+
+El dataset utilizado se encuentra en el link MIO-TCD y adentro en el enlace de descarga "MIO-TCD-Classification"

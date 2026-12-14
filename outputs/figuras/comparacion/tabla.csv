@@ -1,0 +1,5 @@
+modelo,F1 macro (9 clases),F1 macro (4 categorías),Accuracy (9 clases),Parámetros (M),Tamaño (MB),Latencia CPU (ms),Entrenamiento (min),Épocas,Fin del entrenamiento
+mobilenet_v3_large,0.8867725317278514,0.9710431745960262,0.9494475100297126,4.213561,17.06,10.63,17.2,12,early stopping en la época 12 de 23
+cnn_base,0.5942255068084432,0.8076570790268649,0.7726507195377432,0.391209,1.58,4.43,17.3,12,"early stopping en la época 12, que era también el tope"
+efficientnet_b0,0.9189234816356419,0.9774009084781601,0.9600043815809292,4.019077,16.37,13.24,27.1,12,tope de 12 épocas sin early stopping; mejor en la época 9
+deit_tiny,0.8810674424981483,0.9612934509409871,0.9476948776580449,5.526153,22.16,9.83,17.9,12,tope de 12 épocas sin early stopping; seguía mejorando

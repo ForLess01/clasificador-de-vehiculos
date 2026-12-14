@@ -1,0 +1,327 @@
+{
+ "dispositivo": {
+  "tipo": "emulador AVD Pixel_10_Pro (headless)",
+  "modelo": "sdk_gphone16k_arm64",
+  "android": "17",
+  "abi": "arm64-v8a",
+  "host": "Mac con Apple Silicon",
+  "nota": "emulador: la latencia no representa a un celular físico"
+ },
+ "apk": {
+  "ruta": "outputs/app/clasificador_vehiculos.apk",
+  "bytes": 240450195,
+  "version": "2.0 (versionCode 2)",
+  "minSdk": 28,
+  "anterior": "outputs/app/version_1/clasificador_vehiculos.apk (132513190 bytes)"
+ },
+ "pruebas": {
+  "testDebugUnitTest": {
+   "ejecutadas": 49,
+   "pasaron": 49,
+   "fallaron": 0,
+   "suites": {
+    "DomainTest": 15,
+    "HierarchyTest": 17,
+    "GeometryTest": 17
+   }
+  },
+  "connectedDebugAndroidTest": {
+   "ejecutadas": 7,
+   "pasaron": 7,
+   "fallaron": 0,
+   "nota": "pipelineAccuracyOnRealPhotos se omite por supuesto (sin conjunto copiado) dentro de Gradle porque Gradle reinstala la app; se ejecutó aparte con am instrument"
+  },
+  "RealPhotosInstrumentedTest_am_instrument": {
+   "EFFICIENTNET": {
+    "n": 144,
+    "clase_ok": 125,
+    "categoria_ok": 133,
+    "autos_ok": 43,
+    "autos_n": 45,
+    "detector_mediana_ms": 22.4
+   },
+   "MOBILENET": {
+    "n": 144,
+    "clase_ok": 111,
+    "categoria_ok": 123,
+    "autos_ok": 40,
+    "autos_n": 45,
+    "detector_mediana_ms": 25.4
+   }
+  }
+ },
+ "autoverificacion": {
+  "EFFICIENTNET": "PASS 9/9 tensores, 9/9 clase ganadora (pantalla Verificación)",
+  "ambos_modelos_instrumentado": "allBinVectorsMatchReferenceJsonForBothModels e imagePathKeepsTopClassForBothModels pasaron"
+ },
+ "latencia_ms": {
+  "detector_benchmark_480x640": {
+   "mediana": 23.4,
+   "min": 21.7,
+   "max": 31.7,
+   "metodo": "5 de calentamiento, mediana de 20, sin cámara"
+  },
+  "clasificador_por_recorte_benchmark": {
+   "EFFICIENTNET": {
+    "mediana": 5.7,
+    "min": 5.4,
+    "max": 12.3
+   },
+   "MOBILENET": {
+    "mediana": 3.0,
+    "min": 2.8,
+    "max": 8.9
+   }
+  },
+  "en_vivo_detector_por_cuadro": {
+   "cuadros": 299,
+   "mediana": 56.3,
+   "p90": 75.6,
+   "camara": "imagefile del emulador",
+   "fps_en_pantalla": "21.9 a 27.8"
+  },
+  "en_vivo_clasificador": "con EfficientNet-B0 los autos no usan el clasificador (τ auto = 1.01); en una corrida anterior con el umbral provisional, ~25 ms por recorte en vivo"
+ },
+ "t1_evaluacion_fotos_reales": [
+  {
+   "detector": "efficientdet_lite0",
+   "clasificador": "EfficientNet-B0",
+   "condicion": "A. Foto completa (v1)",
+   "n": 144,
+   "clase_ok": 48,
+   "categoria_ok": 73,
+   "autos_ok": 3,
+   "autos_n": 45
+  },
+  {
+   "detector": "efficientdet_lite0",
+   "clasificador": "EfficientNet-B0",
+   "condicion": "B. Recorte + clasificador",
+   "n": 144,
+   "clase_ok": 54,
+   "categoria_ok": 77,
+   "autos_ok": 3,
+   "autos_n": 45
+  },
+  {
+   "detector": "efficientdet_lite0",
+   "clasificador": "EfficientNet-B0",
+   "condicion": "C. Jerárquica",
+   "n": 144,
+   "clase_ok": 114,
+   "categoria_ok": 124,
+   "autos_ok": 43,
+   "autos_n": 45
+  },
+  {
+   "detector": "efficientdet_lite0",
+   "clasificador": "EfficientNet-B0",
+   "condicion": "D. Jerárquica + prior (app v2)",
+   "n": 144,
+   "clase_ok": 122,
+   "categoria_ok": 133,
+   "autos_ok": 43,
+   "autos_n": 45
+  },
+  {
+   "detector": "efficientdet_lite0",
+   "clasificador": "MobileNetV3",
+   "condicion": "A. Foto completa (v1)",
+   "n": 144,
+   "clase_ok": 29,
+   "categoria_ok": 40,
+   "autos_ok": 4,
+   "autos_n": 45
+  },
+  {
+   "detector": "efficientdet_lite0",
+   "clasificador": "MobileNetV3",
+   "condicion": "B. Recorte + clasificador",
+   "n": 144,
+   "clase_ok": 40,
+   "categoria_ok": 51,
+   "autos_ok": 3,
+   "autos_n": 45
+  },
+  {
+   "detector": "efficientdet_lite0",
+   "clasificador": "MobileNetV3",
+   "condicion": "C. Jerárquica",
+   "n": 144,
+   "clase_ok": 105,
+   "categoria_ok": 120,
+   "autos_ok": 39,
+   "autos_n": 45
+  },
+  {
+   "detector": "efficientdet_lite0",
+   "clasificador": "MobileNetV3",
+   "condicion": "D. Jerárquica + prior (app v2)",
+   "n": 144,
+   "clase_ok": 111,
+   "categoria_ok": 125,
+   "autos_ok": 39,
+   "autos_n": 45
+  },
+  {
+   "detector": "efficientdet_lite0_int8",
+   "clasificador": "EfficientNet-B0",
+   "condicion": "A. Foto completa (v1)",
+   "n": 144,
+   "clase_ok": 48,
+   "categoria_ok": 73,
+   "autos_ok": 3,
+   "autos_n": 45
+  },
+  {
+   "detector": "efficientdet_lite0_int8",
+   "clasificador": "EfficientNet-B0",
+   "condicion": "B. Recorte + clasificador",
+   "n": 144,
+   "clase_ok": 54,
+   "categoria_ok": 74,
+   "autos_ok": 1,
+   "autos_n": 45
+  },
+  {
+   "detector": "efficientdet_lite0_int8",
+   "clasificador": "EfficientNet-B0",
+   "condicion": "C. Jerárquica",
+   "n": 144,
+   "clase_ok": 114,
+   "categoria_ok": 124,
+   "autos_ok": 42,
+   "autos_n": 45
+  },
+  {
+   "detector": "efficientdet_lite0_int8",
+   "clasificador": "EfficientNet-B0",
+   "condicion": "D. Jerárquica + prior (app v2)",
+   "n": 144,
+   "clase_ok": 121,
+   "categoria_ok": 132,
+   "autos_ok": 42,
+   "autos_n": 45
+  },
+  {
+   "detector": "efficientdet_lite0_int8",
+   "clasificador": "MobileNetV3",
+   "condicion": "A. Foto completa (v1)",
+   "n": 144,
+   "clase_ok": 29,
+   "categoria_ok": 40,
+   "autos_ok": 4,
+   "autos_n": 45
+  },
+  {
+   "detector": "efficientdet_lite0_int8",
+   "clasificador": "MobileNetV3",
+   "condicion": "B. Recorte + clasificador",
+   "n": 144,
+   "clase_ok": 42,
+   "categoria_ok": 50,
+   "autos_ok": 4,
+   "autos_n": 45
+  },
+  {
+   "detector": "efficientdet_lite0_int8",
+   "clasificador": "MobileNetV3",
+   "condicion": "C. Jerárquica",
+   "n": 144,
+   "clase_ok": 104,
+   "categoria_ok": 119,
+   "autos_ok": 39,
+   "autos_n": 45
+  },
+  {
+   "detector": "efficientdet_lite0_int8",
+   "clasificador": "MobileNetV3",
+   "condicion": "D. Jerárquica + prior (app v2)",
+   "n": 144,
+   "clase_ok": 112,
+   "categoria_ok": 124,
+   "autos_ok": 39,
+   "autos_n": 45
+  },
+  {
+   "detector": "efficientdet_lite2",
+   "clasificador": "EfficientNet-B0",
+   "condicion": "A. Foto completa (v1)",
+   "n": 144,
+   "clase_ok": 48,
+   "categoria_ok": 73,
+   "autos_ok": 3,
+   "autos_n": 45
+  },
+  {
+   "detector": "efficientdet_lite2",
+   "clasificador": "EfficientNet-B0",
+   "condicion": "B. Recorte + clasificador",
+   "n": 144,
+   "clase_ok": 53,
+   "categoria_ok": 72,
+   "autos_ok": 2,
+   "autos_n": 45
+  },
+  {
+   "detector": "efficientdet_lite2",
+   "clasificador": "EfficientNet-B0",
+   "condicion": "C. Jerárquica",
+   "n": 144,
+   "clase_ok": 113,
+   "categoria_ok": 125,
+   "autos_ok": 43,
+   "autos_n": 45
+  },
+  {
+   "detector": "efficientdet_lite2",
+   "clasificador": "EfficientNet-B0",
+   "condicion": "D. Jerárquica + prior (app v2)",
+   "n": 144,
+   "clase_ok": 121,
+   "categoria_ok": 134,
+   "autos_ok": 43,
+   "autos_n": 45
+  },
+  {
+   "detector": "efficientdet_lite2",
+   "clasificador": "MobileNetV3",
+   "condicion": "A. Foto completa (v1)",
+   "n": 144,
+   "clase_ok": 29,
+   "categoria_ok": 40,
+   "autos_ok": 4,
+   "autos_n": 45
+  },
+  {
+   "detector": "efficientdet_lite2",
+   "clasificador": "MobileNetV3",
+   "condicion": "B. Recorte + clasificador",
+   "n": 144,
+   "clase_ok": 40,
+   "categoria_ok": 53,
+   "autos_ok": 2,
+   "autos_n": 45
+  },
+  {
+   "detector": "efficientdet_lite2",
+   "clasificador": "MobileNetV3",
+   "condicion": "C. Jerárquica",
+   "n": 144,
+   "clase_ok": 107,
+   "categoria_ok": 122,
+   "autos_ok": 43,
+   "autos_n": 45
+  },
+  {
+   "detector": "efficientdet_lite2",
+   "clasificador": "MobileNetV3",
+   "condicion": "D. Jerárquica + prior (app v2)",
+   "n": 144,
+   "clase_ok": 109,
+   "categoria_ok": 123,
+   "autos_ok": 43,
+   "autos_n": 45
+  }
+ ]
+}
